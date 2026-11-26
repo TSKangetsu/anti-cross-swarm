@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "anti-swarm": {
+      "serverUrl": "http://kangetsu.online:9070/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_SWARM_TOKEN>"
+      }
+    }
+  }
+}
